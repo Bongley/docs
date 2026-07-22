@@ -1,0 +1,122 @@
+{
+  "projectType": "general",
+  "projectName": "Katz Hardware — Staff Knowledge Base",
+  "projectDescription": "An internal reference for all Katz Hardware employees covering store policies, operational procedures, product definitions, and customer management guidance.",
+  "theme": "maple",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Policies",
+        "groups": [
+          {
+            "group": "Store Policies",
+            "pages": [
+              "policies/overview",
+              "policies/returns-and-exchanges",
+              "policies/pricing-and-discounts",
+              "policies/special-orders",
+              "policies/employee-conduct"
+            ]
+          },
+          {
+            "group": "Safety & Compliance",
+            "pages": [
+              "policies/store-safety",
+              "policies/hazardous-materials",
+              "policies/loss-prevention"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Procedures",
+        "groups": [
+          {
+            "group": "Daily Operations",
+            "pages": [
+              "procedures/opening",
+              "procedures/closing",
+              "procedures/cash-handling",
+              "procedures/inventory-management"
+            ]
+          },
+          {
+            "group": "Customer Service",
+            "pages": [
+              "procedures/handling-complaints",
+              "procedures/processing-returns",
+              "procedures/contractor-accounts",
+              "procedures/escalation"
+            ]
+          },
+          {
+            "group": "Product & Tools",
+            "pages": [
+              "procedures/tool-rental",
+              "procedures/key-cutting",
+              "procedures/paint-mixing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Definitions",
+            "pages": [
+              "reference/product-categories",
+              "reference/trade-terms",
+              "reference/account-types",
+              "reference/abbreviations"
+            ]
+          },
+          {
+            "group": "Quick Guides",
+            "pages": [
+              "reference/common-questions",
+              "reference/vendor-contacts",
+              "reference/emergency-contacts"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Customer Watch",
+        "groups": [
+          {
+            "group": "Problem Customer Guide",
+            "pages": [
+              "customers/overview",
+              "customers/types-of-problem-customers",
+              "customers/de-escalation-techniques"
+            ]
+          },
+          {
+            "group": "Dossiers",
+            "pages": [
+              "customers/dossiers/frequent-returners",
+              "customers/dossiers/known-shoplifters",
+              "customers/dossiers/disruptive-individuals",
+              "customers/dossiers/banned-customers"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Store policies for returns, pricing, and special orders",
+    "Step-by-step operational procedures (open/close, cash, inventory)",
+    "Customer service escalation and complaint handling",
+    "Product & service procedures (tool rental, key cutting, paint mixing)",
+    "Hardware trade terminology and product category definitions",
+    "Vendor and emergency contact quick reference",
+    "Problem customer identification and de-escalation strategies",
+    "Individual customer dossiers with handling notes"
+  ],
+  "publicApiSurface": []
+}
